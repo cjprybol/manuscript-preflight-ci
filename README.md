@@ -1,5 +1,7 @@
 # Manuscript Preflight CI (`mpreflight`)
 
+> **Early prototype.** Local CLI and GitHub Action for citation, bibliography, p-value, and sample-size checks. No tagged release. Not on PyPI. Installation is from source. Automated findings require human interpretation.
+
 [![CI](https://github.com/cjprybol/manuscript-preflight-ci/actions/workflows/ci.yml/badge.svg)](https://github.com/cjprybol/manuscript-preflight-ci/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
@@ -37,7 +39,7 @@
 ```
 
 - **100% Ephemeral & Pre-Submission Safe:** Runs locally on your workstation or private GitHub Actions runner. Unpublished manuscript prose is never uploaded to third-party servers, preserving confidentiality and `35 U.S.C. § 102` patent novelty.
-- **Live Open Bibliographic Verification:** Queries live **Crossref** (including **Retraction Watch** `update-to` notices), **OpenAlex (CC0)**, and **NCBI PubMed E-utilities** by DOI/PMID only — reporting upstream notice types verbatim (`RetractionIn`, `ExpressionOfConcernIn`, `ErratumIn`) and catching title/DOI swaps without storing or redistributing copyrighted abstracts.
+- **Live Open Bibliographic Verification:** Queries live **Crossref** (including **Retraction Watch** `update-to` notices), **OpenAlex (CC0)**, and **NCBI PubMed E-utilities** by DOI/PMID only, reporting upstream notice types verbatim (`RetractionIn`, `ExpressionOfConcernIn`, `ErratumIn`) and catching title/DOI swaps without storing or redistributing copyrighted abstracts.
 - **Deterministic Math & Table Reconciliation:**
   - **Table-vs-Prose Cohort `N` Drift:** Flags mismatches between prose cohort statements (`"n = 142 evaluable patients"`) and Markdown/LaTeX/DOCX table arm totals (`71 + 68 = 139`).
   - **GRIM Granularity Check:** Flags reported subgroup percentages mathematically impossible for integer counts at small sample sizes (`N < 100`).
